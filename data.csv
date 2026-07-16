@@ -1,0 +1,402 @@
+Nama,Critic_Score,User_Score,Sales,Brand,Category,Rating
+Laptop Pro 15,88,8.5,150000,TechMaster,Electronics,4.6
+Smartwatch X100,75,7.2,200000,SmartGear,Wearable,3.9
+Earbuds Z Series,82,8.0,120000,SoundWave,Audio,4.3
+Phone Max Z5,91,9.0,500000,HyperMobile,Smartphones,4.8
+Tablet Pro 10,78,7.5,180000,TechMaster,Electronics,4.1
+Gaming Console X,85,8.3,350000,GameTech,Gaming,4.7
+Camera X Pro,93,9.3,75000,PhotoCraft,Photography,5.0
+Bluetooth Speaker,80,7.8,250000,SoundWave,Audio,4.2
+VR Headset XR,87,8.7,100000,VirtualTech,Gaming,4.6
+Smart TV Ultra 4K,90,8.8,400000,HomeVision,Electronics,4.9
+Laptop Zenith X,92,9.2,250000,ZenTech,Electronics,4.7
+Smartwatch A1,70,6.8,130000,FitTime,Wearable,3.8
+Wireless Earbuds Plus,85,8.4,170000,SonicTech,Audio,4.5
+Mobile Ultra X,89,8.9,350000,SpeedTech,Smartphones,4.6
+SurfaceTab,76,7.0,120000,TechMaster,Electronics,4.0
+Console Pro Max,82,8.1,220000,GameWorld,Gaming,4.4
+Camera Pro 2000,95,9.5,50000,VisionTech,Photography,5.0
+Portable Speaker X,78,7.5,140000,SoundWave,Audio,4.3
+Virtual Reality Headset Plus,88,8.6,110000,ImmersionTech,Gaming,4.8
+4K Smart TV X,93,9.0,300000,ClearVision,Electronics,4.9
+Gaming Laptop R1,88,8.5,400000,TechGamer,Electronics,4.6
+Fitness Tracker X,79,7.4,180000,ActiveLife,Wearable,4.2
+Bluetooth Earbuds Pro,90,9.0,220000,SoundMax,Audio,4.8
+Smartphone V12,85,8.3,500000,MobileKing,Smartphones,4.7
+Tablet Edge 11,80,7.9,150000,TabletPro,Electronics,4.3
+PlayStation 5 Pro,92,9.1,350000,GameWorks,Gaming,5.0
+DSLR Camera 2023,94,9.4,120000,PhotoMax,Photography,5.0
+Portable Speaker XL,76,7.1,130000,SoundBox,Audio,4.1
+Virtual Reality Glasses,87,8.8,110000,VRMaster,Gaming,4.7
+Smart TV V1 8K,95,9.2,450000,HomeTech,Electronics,4.9
+Cereal Crunchy Morning,85,8.3,120000,GoodGrain,Foods,4.5
+Sports Shoes UltraFit,88,8.7,50000,SportX,Apparel,4.8
+Detergent FreshClean,79,7.5,250000,HomeCare,Household,4.2
+Smart Water Bottle,90,9.2,180000,HydroMate,Household,4.9
+T-shirt Cool Wear,82,8.0,35000,FashionX,Apparel,4.3
+Instant Noodles SuperDeluxe,75,7.2,400000,QuickMeal,Foods,3.9
+Shampoo Herbal Glow,91,8.9,150000,HerbaLife,Beauty,4.7
+Toothpaste FreshMint,80,7.8,500000,ClearWhite,Personal Care,4.6
+Blender MaxPro,87,8.5,220000,BlendTech,Appliances,4.8
+Organic Almonds,95,9.5,80000,Nature's Best,Foods,5.0
+Blender Vitamix Pro,88,8.6,200000,VitaTech,Appliances,4.9
+Fitness Tracker FitLife,87,8.4,250000,FitnessX,Wearable,4.7
+Cushion Pillow Comfort,80,7.9,30000,HomeComfort,Household,4.3
+Jeans Denim Style,79,7.3,35000,DenimCo,Apparel,4.2
+Micellar Water PureGlow,90,8.8,50000,GlowBeauty,Beauty,4.7
+Juicer ProFresh,86,8.4,220000,JuiceTech,Appliances,4.8
+Digital Camera SnapPro,94,9.1,120000,PhotoMaster,Photography,5.0
+Electric Kettle RapidBoil,83,8.1,130000,HomeEssentials,Appliances,4.6
+Smart Ring FitTrack,89,8.8,90000,FitnessTech,Wearable,4.9
+Smart Thermostat HomeTemp,91,8.9,110000,SmartHome,Home Electronics,4.7
+Sunglasses SunGuard,85,8.3,50000,SunTech,Apparel,4.6
+Instant Coffee SmoothBrew,80,7.8,600000,CoffeeMasters,Foods,4.4
+Couch LuxComfort,88,8.7,70000,HomeComfort,Household,4.8
+Men's Jacket ArcticWarm,86,8.2,120000,FashionKing,Apparel,4.5
+Perfume FreshBloom,93,9.2,90000,FloralScents,Beauty,4.9
+Lawn Mower PowerTrim,85,8.5,130000,GardenTech,Appliances,4.6
+Detergent FreshClean,79,7.5,250000,HomeCare,Household,4.2
+Toothpaste FreshMint,80,7.8,500000,ClearWhite,Personal Care,4.6
+Hand Soap PureClean,85,8.3,150000,CleanHands,Personal Care,4.7
+All-Purpose Cleaner QuickClean,83,8.1,300000,HomeEssentials,Household,4.5
+Disinfectant Spray SafeGuard,88,8.6,200000,SafeClean,Household,4.8
+Air Freshener FreshBreeze,87,8.5,180000,AirPure,Household,4.6
+Glass Cleaner ClearView,84,8.2,220000,ClearShine,Household,4.4
+Laundry Detergent UltraClean,90,9.0,350000,WashPro,Household,4.9
+Floor Cleaner ShineBright,86,8.4,250000,HomeCare,Household,4.7
+Cleaning Wipes GermAway,82,8.0,120000,FreshStart,Household,4.3
+Surface Disinfectant UltraGuard,89,8.8,180000,GuardClean,Household,4.9
+Carpet Cleaner DeepClean,80,7.9,70000,FreshScent,Household,4.2
+Fabric Softener SoftFeel,88,8.6,50000,FabricCare,Household,4.8
+Dishwashing Liquid SparkleClean,85,8.3,200000,CleanDishes,Household,4.6
+Toilet Cleaner FreshPower,90,8.9,150000,PowerClean,Household,4.7
+Mop and Bucket CleanSweep,84,8.2,250000,HomeEssentials,Household,4.5
+Sanitizing Gel CleanHands,92,9.1,100000,SafeTouch,Personal Care,5.0
+Laundry Stain Remover StainOut,87,8.4,180000,StainFix,Household,4.6
+Kitchen Cleaner FreshScent,83,8.0,300000,KitchenClean,Household,4.4
+Pet Odor Neutralizer FreshAir,85,8.2,120000,PetClean,Household,4.5
+Hand Sanitizer PureTouch,93,9.3,400000,SafeHands,Personal Care,5.0
+Dishwasher Tablets CleanTabs,86,8.3,250000,DishTech,Household,4.6
+Broom and Dustpan QuickSweep,81,7.8,200000,HomeTools,Household,4.3
+Drain Cleaner TurboClean,88,8.7,150000,ClogFix,Household,4.8
+Microfiber Cleaning Cloth,84,8.1,130000,ClearCloth,Household,4.6
+Shower Cleaner FreshShine,82,7.9,180000,ShowerClean,Household,4.4
+Window Cleaning Kit ClearGlass,90,8.9,120000,GlassMaster,Household,4.9
+Mineral Water PureSpring,88,8.5,500000,SpringWater,Drinks,4.7
+Coffee Espresso Blend,90,9.2,300000,CoffeeCo,Drinks,4.8
+Green Tea MatchaBoost,85,8.1,400000,TeaMasters,Drinks,4.6
+Apple Juice FreshApple,87,8.3,600000,FruitDrinks,Drinks,4.7
+Orange Juice Sunburst,89,8.4,700000,FreshSqueeze,Drinks,4.8
+Lemonade ZestyLemon,84,8.0,250000,LemonLuxe,Drinks,4.5
+Coconut Water TropicFresh,91,9.0,450000,TropicalBreeze,Drinks,4.9
+Energy Drink PowerFuel,92,9.3,350000,EnergyPlus,Drinks,5.0
+Soda ColaSpark,80,7.5,1000000,ColaKing,Drinks,4.3
+Iced Tea CoolBrew,86,8.2,300000,TeaLovers,Drinks,4.6
+Milkshake VanillaDream,83,7.8,500000,MilkMaster,Drinks,4.4
+Sports Drink HydrateX,88,8.6,250000,HydraForce,Drinks,4.7
+Hot Chocolate ChocoWarm,90,8.9,600000,ChocoHeaven,Drinks,4.8
+Smoothie BerryBlend,89,8.7,350000,FruitFusion,Drinks,4.8
+Tea Herbal Relax,86,8.3,200000,CalmTea,Drinks,4.6
+Lemon Iced Tea SweetLemon,85,8.1,150000,TeaBreeze,Drinks,4.5
+Sparkling Water PureFizz,88,8.4,450000,FizzX,Drinks,4.7
+Coconut Milk PureCoconut,87,8.2,300000,TropicalDelights,Drinks,4.6
+Apple Cider Vinegar Drink HealthySip,90,9.1,200000,ApplePure,Drinks,4.9
+Cold Brew Coffee ChillBrew,91,9.0,250000,CoffeeLuxe,Drinks,4.9
+Fruit Punch TropicalFusion,84,7.9,150000,FruitFiesta,Drinks,4.4
+Chai Latte SpiceChai,89,8.7,300000,ChaiCraft,Drinks,4.8
+Washing Machine EcoClean,90,8.7,300000,HomeTech,Goods,4.8
+Smartphone Z Pro,88,8.5,500000,TechNova,Goods,4.7
+Electric Kettle QuickBoil,85,8.0,200000,KettleCo,Goods,4.5
+Cordless Vacuum Cleaner PowerClean,92,9.2,150000,VacuumX,Goods,4.9
+LED Television UltraView,89,8.6,400000,VisionPlus,Goods,4.8
+Refrigerator CoolMaster,91,9.0,350000,ChillTech,Goods,4.9
+Laptop UltraSpeed,87,8.3,600000,TechMasters,Goods,4.6
+Electric Fan BreezeCool,84,7.9,250000,AirTech,Goods,4.4
+Dishwasher WashEase,86,8.1,180000,HomeEase,Goods,4.6
+Microwave Oven QuickHeat,88,8.4,220000,MicrowavePro,Goods,4.7
+Blender SmoothieMax,82,7.8,120000,BlendX,Goods,4.3
+Air Conditioner CoolFlow,93,9.3,500000,AirCool,Goods,5.0
+Washing Machine TurboWash,85,8.2,300000,HomeTech,Goods,4.6
+Smartwatch ActiveFit,90,8.8,450000,FitnessPro,Goods,4.8
+Electric Heater WarmUp,83,7.6,200000,HeatMaster,Goods,4.3
+Coffee Maker BrewMaster,87,8.0,350000,BrewTech,Goods,4.7
+Portable Speaker SoundWave,89,8.3,400000,SoundMax,Goods,4.7
+Camera DSLR ProCapture,91,9.1,250000,PhotoTech,Goods,4.9
+Pressure Cooker SpeedCook,84,7.8,150000,KitchenPro,Goods,4.5
+Iron Press PowerPress,88,8.2,180000,HomeEase,Goods,4.6
+Digital Thermometer SmartTemp,85,8.0,130000,HealthTech,Goods,4.4
+Cordless Drill Pro,91,9.1,200000,PowerMax,Tools,4.8
+Angle Grinder X500,87,8.4,150000,GrindTech,Tools,4.7
+Impact Wrench HeavyDuty,89,8.6,180000,ToolForce,Tools,4.8
+Circular Saw ProCut,90,8.8,220000,BladeMaster,Tools,4.9
+Electric Screwdriver SmartDrive,85,8.0,120000,ScrewTech,Tools,4.5
+Table Saw MasterCut,92,9.0,300000,MasterTools,Tools,5.0
+Jigsaw PrecisionCut,88,8.3,170000,PowerEdge,Tools,4.7
+Rotary Tool FlexiPro,84,7.8,140000,FlexTools,Tools,4.4
+Portable Air Compressor,86,8.1,200000,CompressorX,Tools,4.6
+Power Sander SmoothFinish,83,7.5,130000,FinishPro,Tools,4.3
+Welding Machine WeldMax,90,8.7,250000,WeldTech,Tools,4.8
+Miter Saw AnglePro,89,8.5,160000,AngleX,Tools,4.7
+Chainsaw PowerCut,91,9.2,210000,TreeMaster,Tools,4.9
+Heat Gun ThermoPro,85,7.9,110000,HeatWave,Tools,4.5
+Electric Router CutMaster,87,8.0,140000,RouterX,Tools,4.6
+Band Saw ProCut,90,8.6,220000,SawMaster,Tools,4.8
+Electric Planer SmoothCut,88,8.2,180000,PlanerX,Tools,4.7
+Corded Drill Master,86,7.8,190000,DrillMaster,Tools,4.4
+Pressure Washer CleanMax,92,9.3,300000,WashPro,Tools,5.0
+Nail Gun SpeedNail,89,8.5,250000,NailTech,Tools,4.7
+Thermometer Digital Max,92,9.3,300000,HealthTech,HealthTools,4.9
+Blood Pressure Monitor Pro,89,8.8,250000,MedCare,HealthTools,4.7
+Oxygen Concentrator X200,88,8.5,220000,MedTech,HealthTools,4.8
+Pulse Oximeter Plus,90,9.0,180000,LifeTech,HealthTools,4.8
+Electric Blood Glucose Meter,85,7.9,150000,DiabeCare,HealthTools,4.6
+CPAP Machine SleepX,91,9.2,200000,SleepCare,HealthTools,4.9
+Stethoscope MedPro,87,8.2,120000,MedMaster,HealthTools,4.7
+Wheelchair ComfortX,90,8.7,170000,ComfortTech,HealthTools,4.8
+Portable Nebulizer Ultra,86,8.1,130000,MedNeb,HealthTools,4.5
+Digital Thermometer BabyCare,84,7.8,110000,BabyHealth,HealthTools,4.4
+ECG Monitor HeartCare,93,9.4,250000,CardioTech,HealthTools,5.0
+TENS Pain Relief Device,88,8.3,140000,PainTech,HealthTools,4.7
+Infrared Thermometer Pro,89,8.6,200000,HeatHealth,HealthTools,4.8
+Hearing Aid SoundMaster,90,8.9,180000,SoundCare,HealthTools,4.9
+Stretching Machine FlexiFit,82,7.5,110000,FitnessTech,HealthTools,4.3
+Electric Muscle Stimulator FitStim,87,8.0,120000,StimTech,HealthTools,4.6
+Hearing Protection EarGuard,85,7.7,90000,QuietTech,HealthTools,4.4
+Personal Health Scale BodyTrack,88,8.4,140000,HealthTrack,HealthTools,4.7
+Smart Band HealthMonitor,90,9.0,200000,HealthTrack,HealthTools,4.9
+Paracetamol 500mg,92,9.3,500000,MedPharma,Obat,4.8
+Ibuprofen 200mg,88,8.7,400000,PharmaCo,Obat,4.6
+Amoxicillin 250mg,90,9.0,350000,HealthMeds,Obat,4.7
+Vitamin C 1000mg,85,8.4,600000,VitCare,Obat,4.5
+Cough Syrup Plus,80,7.9,250000,CureMed,Obat,4.2
+Antacid 10mg,87,8.1,300000,StomachRelief,Obat,4.6
+Aspirin 500mg,91,8.9,450000,PharmaMax,Obat,4.7
+Multivitamin Complex,86,8.3,200000,VitPlus,Obat,4.4
+Zinc Tablets 50mg,84,7.8,220000,HealthPlus,Obat,4.3
+Antihistamine 10mg,90,8.8,280000,AllerCare,Obat,4.7
+Penicillin 500mg,92,9.1,370000,MedCare,Obat,4.8
+Diabetes Medication,89,8.6,320000,DiabeCare,Obat,4.6
+Ciprofloxacin 500mg,88,8.4,290000,HealthMeds,Obat,4.5
+Iron Supplement 100mg,87,8.2,240000,IronTech,Obat,4.6
+Probiotic Capsules,86,8.0,150000,ProBioMed,Obat,4.4
+Antibiotic Ointment,85,7.9,200000,CureTech,Obat,4.3
+Pain Relief Cream,83,7.7,180000,PainAway,Obat,4.2
+Cold & Flu Medicine,90,8.8,330000,MedPharma,Obat,4.7
+Samsung Galaxy S23 Ultra,93,9.5,1000000,Samsung,Smartphones,4.9
+iPhone 15 Pro Max,95,9.6,1200000,Apple,Smartphones,5.0
+Google Pixel 8 Pro,91,9.2,800000,Google,Smartphones,4.8
+OnePlus 11 Pro,90,9.0,750000,OnePlus,Smartphones,4.7
+Xiaomi 13 Pro,88,8.8,600000,Xiaomi,Smartphones,4.6
+Oppo Find X6 Pro,89,8.9,450000,Oppo,Smartphones,4.7
+Vivo X90 Pro+,87,8.7,500000,Vivo,Smartphones,4.5
+Realme GT 2 Pro,85,8.5,550000,Realme,Smartphones,4.4
+Samsung Galaxy Z Fold 5,92,9.3,300000,Samsung,Smartphones,4.8
+Motorola Edge 40 Pro,86,8.6,250000,Motorola,Smartphones,4.6
+Sony Xperia 1 V,91,9.1,350000,Sony,Smartphones,4.7
+Asus Zenfone 10,85,8.5,400000,Asus,Smartphones,4.4
+Xiaomi Redmi Note 12,80,8.0,700000,Xiaomi,Smartphones,4.2
+Honor Magic 5 Pro,89,8.9,550000,Huawei,Smartphones,4.6
+Nokia X30,83,8.3,200000,Nokia,Smartphones,4.3
+Samsung Galaxy A54 5G,86,8.6,650000,Samsung,Smartphones,4.5
+iPhone 14 Pro,94,9.4,1100000,Apple,Smartphones,4.9
+Dell XPS 13,90,9.2,500000,Dell,Laptop,4.7
+MacBook Air M2,95,9.5,700000,Apple,Laptop,5.0
+HP Spectre x360,88,8.9,300000,HP,Laptop,4.6
+Lenovo ThinkPad X1 Carbon,93,9.3,450000,Lenovo,Laptop,4.8
+Asus ROG Zephyrus G14,91,9.0,400000,Asus,Laptop,4.7
+Microsoft Surface Laptop 5,87,8.8,250000,Microsoft,Laptop,4.5
+Acer Swift 3,85,8.7,350000,Acer,Laptop,4.4
+Razer Blade 15,94,9.4,600000,Razer,Laptop,4.9
+LG Gram 17,88,8.8,200000,LG,Laptop,4.6
+Alienware m15 R6,92,9.2,550000,Dell,Laptop,4.8
+MacBook Pro 16 M1,96,9.6,800000,Apple,Laptop,5.0
+HP Omen 16,89,8.9,300000,HP,Laptop,4.7
+Lenovo Legion 5 Pro,90,9.1,400000,Lenovo,Laptop,4.7
+MSI GS66 Stealth,91,9.0,450000,MSI,Laptop,4.8
+Asus ZenBook Flip 14,86,8.6,250000,Asus,Laptop,4.4
+Samsung Galaxy Book Pro 360,88,8.7,150000,Samsung,Laptop,4.5
+Toyota Corolla,90,8.9,1500000,Toyota,Kendaraan,4.7
+Honda Civic,85,8.8,1200000,Honda,Kendaraan,4.6
+BMW 3 Series,93,9.1,500000,BMW,Kendaraan,4.8
+Tesla Model 3,95,9.5,800000,Tesla,Kendaraan,5.0
+Ford Mustang,88,8.6,400000,Ford,Kendaraan,4.5
+Chevrolet Camaro,87,8.7,350000,Chevrolet,Kendaraan,4.4
+Audi A4,92,9.0,600000,Audi,Kendaraan,4.7
+Mercedes-Benz C-Class,94,9.3,700000,Mercedes-Benz,Kendaraan,4.9
+Nissan Altima,83,8.3,1100000,Nissan,Kendaraan,4.3
+Hyundai Sonata,86,8.5,800000,Hyundai,Kendaraan,4.4
+Volkswagen Golf,89,8.8,450000,Volkswagen,Kendaraan,4.6
+Subaru Impreza,84,8.4,300000,Subaru,Kendaraan,4.5
+Mazda 3,87,8.7,500000,Mazda,Kendaraan,4.6
+Jaguar XE,91,9.0,200000,Jaguar,Kendaraan,4.7
+Porsche 911,98,9.6,100000,Porsche,Kendaraan,5.0
+Lexus IS,90,8.9,600000,Lexus,Kendaraan,4.7
+Lipstick Velvet Red,90,9.2,500000,BeautyGlam,Make Up,4.8
+Foundation GlowPro,85,8.8,300000,GlowBeauty,Make Up,4.6
+Mascara LashMaster,88,9.0,200000,LashGlam,Make Up,4.7
+Eyeshadow Palette Luxe,92,9.4,150000,ColorWave,Make Up,5.0
+Blush On Radiant,87,8.7,180000,PrettyInPink,Make Up,4.5
+Eyebrow Pencil Perfect,84,8.5,250000,SharpBrows,Make Up,4.4
+Primer PerfectMatte,89,8.9,350000,FlawlessSkin,Make Up,4.7
+Makeup Setting Spray Fixer,91,9.1,400000,StayFresh,Make Up,4.9
+Highlighter ShinyGlow,90,9.2,220000,GlowUp,Make Up,4.8
+Concealer MagicCover,86,8.6,270000,CoverBeauty,Make Up,4.6
+Lip Gloss Crystal Shine,93,9.3,600000,ShineGlam,Make Up,5.0
+Nail Polish ColorBurst,85,8.5,150000,PolishQueen,Make Up,4.5
+Bronzer GlowTan,88,8.8,200000,SunKissed,Make Up,4.7
+Setting Powder SmoothFinish,87,8.7,180000,SmoothSkin,Make Up,4.6
+Contour Stick Sculpt,89,8.9,210000,ShapeIt,Make Up,4.8
+Facial Cleanser BrightGlow,92,9.3,350000,GlowSkin,Skin Care,4.9
+Moisturizer HydrateMax,89,8.9,500000,HydraBeauty,Skin Care,4.7
+Sunscreen SPF50,91,9.1,450000,SunGuard,Skin Care,4.8
+Anti-Aging Serum ProAge,90,9.0,300000,AgeLess,Skin Care,4.6
+Night Cream Rejuvenate,88,8.8,250000,Restora,Skin Care,4.5
+Vitamin C Serum BrightenUp,93,9.4,400000,GlowC,Skin Care,5.0
+Exfoliating Scrub SmoothSkin,87,8.7,280000,FreshGlow,Skin Care,4.6
+Eye Cream Revitalize,86,8.6,220000,RevitaEye,Skin Care,4.4
+Hydrating Toner PureMist,85,8.5,350000,PureBeauty,Skin Care,4.3
+Acne Treatment ClearSkin,84,8.4,400000,ClearUp,Skin Care,4.2
+Retinol Cream AgeDefy,90,9.0,270000,DefySkin,Skin Care,4.7
+Lip Balm SoftTouch,80,8.0,150000,SoftLips,Skin Care,4.0
+Peel-Off Mask RadianceGlow,88,8.8,180000,GlowFace,Skin Care,4.5
+Facial Mist RefreshMist,87,8.7,220000,FreshMist,Skin Care,4.6
+Face Oil NourishGlow,89,8.9,200000,GlowEssence,Skin Care,4.7
+Chanel No. 5,95,9.6,200000,Chanel,Parfum,4.9
+Dior Sauvage,92,9.4,350000,Dior,Parfum,4.8
+Yves Saint Laurent Black Opium,90,9.2,500000,Yves Saint Laurent,Parfum,4.7
+Tom Ford Black Orchid,94,9.5,280000,Tom Ford,Parfum,4.9
+Creed Aventus,96,9.7,150000,Creed,Parfum,5.0
+Giorgio Armani Acqua di Gio,93,9.3,400000,Giorgio Armani,Parfum,4.8
+Acqua di Parma Colonia,91,9.1,180000,Acqua di Parma,Parfum,4.7
+Paco Rabanne 1 Million,89,8.8,350000,Paco Rabanne,Parfum,4.6
+Viktor & Rolf Flowerbomb,92,9.4,250000,Viktor & Rolf,Parfum,4.8
+Jo Malone London English Pear & Freesia,90,9.2,200000,Jo Malone,Parfum,4.7
+Calvin Klein Euphoria,88,8.7,300000,Calvin Klein,Parfum,4.5
+Marc Jacobs Daisy,91,9.0,220000,Marc Jacobs,Parfum,4.6
+Hermès Terre d'Hermès,94,9.5,150000,Hermès,Parfum,4.9
+Gucci Bloom,89,8.9,250000,Gucci,Parfum,4.6
+Le Labo Santal 33,97,9.8,100000,Le Labo,Parfum,5.0
+Honda CBR1000RR,93,9.4,50000,Honda,Motor,4.8
+Yamaha YZF-R1,91,9.3,40000,Yamaha,Motor,4.7
+Kawasaki Ninja ZX-10R,94,9.5,35000,Kawasaki,Motor,4.9
+Kawasaki Ninja RR New 2014,99,9.9,99999,Kawasaki,Motor,5.0
+Suzuki GSX-R1000,92,9.2,30000,Suzuki,Motor,4.7
+Ducati Panigale V4,95,9.6,25000,Ducati,Motor,5.0
+BMW S1000RR,94,9.4,20000,BMW,Motor,4.9
+KTM 1290 Super Duke R,93,9.3,22000,KTM,Motor,4.8
+Aprilia RSV4 1100 Factory,94,9.5,18000,Aprilia,Motor,4.9
+Harley-Davidson Street Glide,89,8.8,35000,Harley-Davidson,Motor,4.6
+Triumph Speed Triple 1200 RS,91,9.1,15000,Triumph,Motor,4.7
+Honda CB500X,88,8.7,40000,Honda,Motor,4.5
+Yamaha MT-09,90,9.0,30000,Yamaha,Motor,4.6
+Indian FTR 1200,92,9.3,25000,Indian,Motor,4.8
+MV Agusta Brutale 1000 RR,96,9.7,15000,MV Agusta,Motor,5.0
+Buell 1190RX,90,9.1,20000,Buell,Motor,4.6
+Ballpoint Pen,85,8.2,1000000,Bic,Stationery,4.6
+Notebook A4,90,8.8,2000000,Oxford,Stationery,4.7
+Pencil Set,80,7.5,1500000,Staedtler,Stationery,4.3
+Marker Set,88,8.3,1200000,Sharpie,Stationery,4.5
+Sticky Notes,87,8.0,1800000,Post-it,Stationery,4.4
+Highlighter Pen,89,8.7,1400000,Stabilo,Stationery,4.6
+Eraser,82,7.9,1000000,Faber-Castell,Stationery,4.2
+Ruler,84,8.1,1300000,Maped,Stationery,4.5
+Paper Clips,81,7.8,1100000,Office Depot,Stationery,4.3
+Glue Stick,85,8.4,1700000,Elmers,Stationery,4.6
+Scissors,83,7.6,1400000,Fiskars,Stationery,4.4
+Binder,90,8.9,1500000,Leitz,Stationery,4.7
+Tape,86,8.2,1600000,Scotch,Stationery,4.5
+File Folders,88,8.5,1800000,Oxford,Stationery,4.7
+Clipboards,84,8.0,1000000,Officemate,Stationery,4.3
+Diaper,90,9.0,1500000,BrandA,Kebutuhan Ibu dan Bayi,4.8
+Baby Wipes,88,8.7,1200000,BrandB,Kebutuhan Ibu dan Bayi,4.7
+Baby Bottle,85,8.5,1000000,BrandC,Kebutuhan Ibu dan Bayi,4.6
+Baby Lotion,87,8.8,800000,BrandD,Kebutuhan Ibu dan Bayi,4.7
+Baby Shampoo,86,8.4,1100000,BrandE,Kebutuhan Ibu dan Bayi,4.5
+Breast Pump,92,9.2,2000000,BrandF,Kebutuhan Ibu dan Bayi,4.9
+Baby Powder,80,7.9,900000,BrandG,Kebutuhan Ibu dan Bayi,4.3
+Baby Food,89,8.6,1300000,BrandH,Kebutuhan Ibu dan Bayi,4.7
+Nursing Pads,84,8.1,950000,BrandI,Kebutuhan Ibu dan Bayi,4.5
+Baby Swing,91,9.1,1400000,BrandJ,Kebutuhan Ibu dan Bayi,4.8
+Pacifier,82,8.0,700000,BrandK,Kebutuhan Ibu dan Bayi,4.4
+Stroller,93,9.3,1600000,BrandL,Kebutuhan Ibu dan Bayi,4.9
+Car Seat,90,8.9,1500000,BrandM,Kebutuhan Ibu dan Bayi,4.8
+Baby Clothes,85,8.3,1700000,BrandN,Kebutuhan Ibu dan Bayi,4.6
+Diaper Cream,88,8.7,1100000,BrandO,Kebutuhan Ibu dan Bayi,4.7
+Baby Blanket,86,8.5,1200000,BrandP,Kebutuhan Ibu dan Bayi,4.6
+Baby Carrier,90,9.0,1300000,BrandQ,Kebutuhan Ibu dan Bayi,4.8
+Infant Formula,89,8.8,1000000,BrandR,Kebutuhan Ibu dan Bayi,4.7
+Baby Monitor,91,9.1,1400000,BrandS,Kebutuhan Ibu dan Bayi,4.9
+Thermometer,84,8.1,950000,BrandT,Kebutuhan Ibu dan Bayi,4.5
+Baby Soap,85,8.3,1100000,BrandU,Kebutuhan Ibu dan Bayi,4.6
+Baby Socks,82,8.0,1000000,BrandV,Kebutuhan Ibu dan Bayi,4.4
+Baby Shoes,83,8.1,1200000,BrandW,Kebutuhan Ibu dan Bayi,4.5
+Breastfeeding Pillow,90,8.9,1300000,BrandX,Kebutuhan Ibu dan Bayi,4.8
+Diaper Bag,88,8.7,950000,BrandY,Kebutuhan Ibu dan Bayi,4.7
+Baby Bed,93,9.3,1400000,BrandZ,Kebutuhan Ibu dan Bayi,4.9
+Infant Clothes,85,8.2,1100000,BrandA2,Kebutuhan Ibu dan Bayi,4.6
+Feeding Bottle,86,8.4,1200000,BrandB2,Kebutuhan Ibu dan Bayi,4.7
+Baby Teething Toy,84,8.1,900000,BrandC2,Kebutuhan Ibu dan Bayi,4.5
+Baby Oil,87,8.5,1300000,BrandD2,Kebutuhan Ibu dan Bayi,4.7
+Infant Gown,89,8.8,1100000,BrandE2,Kebutuhan Ibu dan Bayi,4.8
+Baby Towel,90,9.0,1200000,BrandF2,Kebutuhan Ibu dan Bayi,4.9
+Baby Bath Tub,85,8.3,1100000,BrandG2,Kebutuhan Ibu dan Bayi,4.6
+Baby Books,83,8.1,700000,BrandH2,Kebutuhan Ibu dan Bayi,4.4
+Baby Bib,86,8.4,1200000,BrandI2,Kebutuhan Ibu dan Bayi,4.7
+Baby Hat,87,8.6,1000000,BrandJ2,Kebutuhan Ibu dan Bayi,4.8
+Baby Mittens,85,8.2,950000,BrandK2,Kebutuhan Ibu dan Bayi,4.5
+Maternity Wear,88,8.7,1300000,BrandL2,Kebutuhan Ibu dan Bayi,4.7
+Pregnancy Test Kit,89,8.8,1100000,BrandM2,Kebutuhan Ibu dan Bayi,4.8
+Baby Changing Pad,90,8.9,1000000,BrandN2,Kebutuhan Ibu dan Bayi,4.9
+Bottled Water,84,8.1,1200000,BrandO2,Kebutuhan Ibu dan Bayi,4.5
+Bedding Set,88,8.6,1500000,BrandP2,Kebutuhan Ibu dan Bayi,4.7
+Baby Car Seat Cover,90,8.9,1300000,BrandQ2,Kebutuhan Ibu dan Bayi,4.8
+Baby Swing Seat,85,8.3,950000,BrandR2,Kebutuhan Ibu dan Bayi,4.6
+Baby Spoon,86,8.4,800000,BrandS2,Kebutuhan Ibu dan Bayi,4.7
+Baby Crib,92,9.2,1100000,BrandT2,Kebutuhan Ibu dan Bayi,4.9
+Thermal Baby Bottle,90,8.9,1500000,BrandU2,Kebutuhan Ibu dan Bayi,4.8
+Baby Safety Gate,89,8.8,1200000,BrandV2,Kebutuhan Ibu dan Bayi,4.7
+Diaper Bag Backpack,91,9.1,1000000,BrandW2,Kebutuhan Ibu dan Bayi,4.9
+Vitamin C,90,9.2,2000000,BrandA,Vitamin,4.9
+Vitamin D,88,8.9,1800000,BrandB,Vitamin,4.8
+Vitamin E,85,8.6,1500000,BrandC,Vitamin,4.7
+Multivitamin,92,9.3,2200000,BrandD,Vitamin,4.9
+Vitamin A,87,8.8,1300000,BrandE,Vitamin,4.7
+Vitamin B Complex,89,8.7,1700000,BrandF,Vitamin,4.8
+Folic Acid,86,8.5,1400000,BrandG,Vitamin,4.6
+Vitamin K,84,8.3,900000,BrandH,Vitamin,4.5
+Biotin,90,9.0,1600000,BrandI,Vitamin,4.9
+Calcium,91,9.1,2000000,BrandJ,Vitamin,4.9
+Magnesium,88,8.8,1100000,BrandK,Vitamin,4.7
+Iron,86,8.4,1000000,BrandL,Vitamin,4.6
+Zinc,89,8.9,1300000,BrandM,Vitamin,4.8
+Probiotic,92,9.2,1500000,BrandN,Vitamin,4.9
+Vitamin B12,87,8.6,1200000,BrandO,Vitamin,4.7
+Vitamin C 1000mg,90,9.1,1900000,BrandP,Vitamin,4.9
+Vitamin D3,88,8.7,1100000,BrandQ,Vitamin,4.8
+Vitamin E 400 IU,85,8.5,800000,BrandR,Vitamin,4.7
+Vitamin C Gummies,91,9.0,1500000,BrandS,Vitamin,4.8
+Vitamin B6,84,8.3,700000,BrandT,Vitamin,4.5
+Vitamin A Retinol,89,8.8,1300000,BrandU,Vitamin,4.7
+Vitamin D2,87,8.5,900000,BrandV,Vitamin,4.6
+Methylcobalamin,92,9.2,1600000,BrandW,Vitamin,4.9
+Folic Acid 800mcg,88,8.7,1200000,BrandX,Vitamin,4.8
+CoQ10,90,9.1,1400000,BrandY,Vitamin,4.9
+Omega-3,91,9.3,1800000,BrandZ,Vitamin,5.0
+L-Carnitine,85,8.4,1000000,BrandA2,Vitamin,4.6
+Vitamin C 500mg,86,8.5,800000,BrandB2,Vitamin,4.6
+Vitamin D3 2000 IU,88,8.8,1200000,BrandC2,Vitamin,4.8
+Vitamin B Complex 50mg,89,8.9,1500000,BrandD2,Vitamin,4.9
+Vitamin E Softgel,90,9.0,1300000,BrandE2,Vitamin,4.8
+Vitamin C 500mg Effervescent,92,9.1,1700000,BrandF2,Vitamin,4.9
+Vitamin D3 1000 IU,84,8.2,900000,BrandG2,Vitamin,4.5
+L-Arginine,86,8.6,1100000,BrandH2,Vitamin,4.7
+Zinc Picolinate,89,8.9,1400000,BrandI2,Vitamin,4.8
+Vitamin B12 Sublingual,90,9.0,1200000,BrandJ2,Vitamin,4.9
+Magnesium Citrate,91,9.2,1600000,BrandK2,Vitamin,4.9
+Vitamin D3 5000 IU,87,8.7,1300000,BrandL2,Vitamin,4.7
+Collagen,92,9.3,2000000,BrandM2,Vitamin,5.0
+Biotin 5000mcg,90,9.1,1500000,BrandN2,Vitamin,4.9
+Iron 65mg,85,8.4,1000000,BrandO2,Vitamin,4.6
+Probiotic 50 Billion,88,8.8,1300000,BrandP2,Vitamin,4.8
+Vitamin C Chewable,89,8.9,1400000,BrandQ2,Vitamin,4.8
+Vitamin D 1000 IU,90,9.0,1600000,BrandR2,Vitamin,4.9
